@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ULTIMATE COMPETITION | LIVE EVENTS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Particle Background -->
+    <div id="particles"></div>
+
+    <!-- Header/Navigation -->
+    <nav class="navbar">
+        <div class="logo">ULTIMATE COMPETITION</div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#ranking">Ranking</a></li>
+            <li><a href="#teams">Teams</a></li>
+        </ul>
+        <div class="hamburger">☰</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">THE ULTIMATE<br><span class="highlight">COMPETITION 2026</span></h1>
+            <p class="hero-tagline">Join the elite. Compete for glory.</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('ranking')">WATCH LEADERBOARD</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('events')">VIEW EVENTS</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ranking Section -->
+    <section id="ranking" class="ranking-section">
+        <div class="container">
+            <h2 class="section-title">🏆 LIVE RANKING</h2>
+            <div class="ranking-container">
+                <div class="rank-row rank-1">
+                    <div class="rank-number">#1</div>
+                    <div class="rank-team">
+                        <div class="team-logo">👑</div>
+                        <div class="team-name">RED DEVILS</div>
+                    </div>
+                    <div class="points">
+                        <span class="label">POINTS</span>
+                        <span class="score" data-score="8540">8,540</span>
+                    </div>
+                </div>
+                <div class="rank-row rank-2">
+                    <div class="rank-number">#2</div>
+                    <div class="rank-team">
+                        <div class="team-logo">⚔️</div>
+                        <div class="team-name">BLACK KNIGHTS</div>
+                    </div>
+                    <div class="points">
+                        <span class="label">POINTS</span>
+                        <span class="score" data-score="8,205">8,205</span>
+                    </div>
+                </div>
+                <div class="rank-row rank-3">
+                    <div class="rank-number">#3</div>
+                    <div class="rank-team">
+                        <div class="team-logo">🔥</div>
+                        <div class="team-name">BLUE PHANTOMS</div>
+                    </div>
+                    <div class="points">
+                        <span class="label">POINTS</span>
+                        <span class="score" data-score="7,890">7,890</span>
+                    </div>
+                </div>
+                <div class="rank-row">
+                    <div class="rank-number">#4</div>
+                    <div class="rank-team">
+                        <div class="team-logo">💎</div>
+                        <div class="team-name">SILVER GUARDS</div>
+                    </div>
+                    <div class="points">
+                        <span class="label">POINTS</span>
+                        <span class="score" data-score="7,450">7,450</span>
+                    </div>
+                </div>
+                <div class="rank-row">
+                    <div class="rank-number">#5</div>
+                    <div class="rank-team">
+                        <div class="team-logo">⭐</div>
+                        <div class="team-name">GOLD LEGENDS</div>
+                    </div>
+                    <div class="points">
+                        <span class="label">POINTS</span>
+                        <span class="score" data-score="7,100">7,100</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events-section">
+        <div class="container">
+            <h2 class="section-title">🎬 UPCOMING EVENTS</h2>
+            <div class="event-grid">
+                <div class="event-card event-card-large">
+                    <div class="event-badge featured">FEATURED</div>
+                    <span class="event-time">TODAY • 7:00 PM</span>
+                    <h3 class="event-title">MASTER CHAMPIONSHIP</h3>
+                    <p class="event-desc">The ultimate battle for supremacy. Winner takes home the championship trophy.</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-progress="65"></div>
+                    </div>
+                    <span class="progress-label">Round 3 of 4 Complete</span>
+                </div>
+
+                <div class="event-card event-card-small">
+                    <span class="event-time">SATURDAY • 6:00 PM</span>
+                    <h3 class="event-title">DOUBLE ELIMINATION</h3>
+                    <p class="event-desc">Classic game show format with high stakes.</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-progress="25"></div>
+                    </div>
+                    <span class="progress-label">Round 1 of 5 - In Progress</span>
+                </div>
+
+                <div class="event-card event-card-small">
+                    <span class="event-time">SUNDAY • 8:00 PM</span>
+                    <h3 class="event-title">FINAL SHOWDOWN</h3>
+                    <p class="event-desc">Top 3 teams face off for the grand prize.</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" data-progress="0"></div>
+                    </div>
+                    <span class="progress-label">Not Started</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teams Section -->
+    <section id="teams" class="teams-section">
+        <div class="container">
+            <h2 class="section-title">🏅 ALL TEAMS</h2>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-icon red">🔴</div>
+                    <h4>RED DEVILS</h4>
+                    <p class="team-stats">8,540 pts | 12 wins</p>
+                    <button class="team-btn">VIEW DETAILS</button>
+                </div>
+                <div class="team-card">
+                    <div class="team-icon blue">🔵</div>
+                    <h4>BLUE PHANTOMS</h4>
+                    <p class="team-stats">7,890 pts | 9 wins</p>
+                    <button class="team-btn">VIEW DETAILS</button>
+                </div>
+                <div class="team-card">
+                    <div class="team-icon green">🟢</div>
+                    <h4>GREEN WOLVES</h4>
+                    <p class="team-stats">6,850 pts | 7 wins</p>
+                    <button class="team-btn">VIEW DETAILS</button>
+                </div>
+                <div class="team-card">
+                    <div class="team-icon yellow">🟡</div>
+                    <h4>YELLOW JACKALS</h4>
+                    <p class="team-stats">6,200 pts | 8 wins</p>
+                    <button class="team-btn">VIEW DETAILS</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ULTIMATE COMPETITION</h3>
+                    <p>The most intense rivalry in entertainment history.</p>
+                </div>
+                <div class="footer-section">
+                    <div class="social-links">
+                        <a href="#" class="social-link">📺</a>
+                        <a href="#" class="social-link">📸</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">▶️</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <p>© 2026 Ultimate Competition Network. All Rights Reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Confetti Animation -->
+    <canvas id="confetti"></canvas>
+
+    <!-- Team Details Modal -->
+    <div class="modal-overlay" id="teamModalOverlay" style="display: none;">
+        <div class="modal-content">
+            <button class="modal-close" id="teamModalClose">&times;</button>
+            <div class="modal-header">
+                <div class="modal-icon"></div>
+                <h3 class="modal-title" id="modalTeamName">TEAM NAME</h3>
+                <p class="modal-rank" id="modalTeamRank">RANKING</p>
+            </div>
+            <div class="modal-body">
+                <div class="modal-stats">
+                    <div class="stat-item">
+                        <span class="stat-label">POINTS</span>
+                        <span class="stat-value" id="modalTeamPoints">0 pts</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">WINS</span>
+                        <span class="stat-value" id="modalTeamWins">0 wins</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">WIN RATE</span>
+                        <span class="stat-value" id="modalTeamWinRate">0%</span>
+                    </div>
+                </div>
+                <div class="team-members">
+                    <h4>TEAM MEMBERS</h4>
+                    <div class="member-list" id="modalMemberList">
+                        <!-- Team members will be injected here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
